@@ -30,8 +30,11 @@ The repository uses the term **session-boundary-associated cardiovascular change
 │   │   └── utils.py
 │   └── analysis/
 │       ├── ecg_transition_analysis_timing_v4.py
-│       └── ecg_transition_v4/
-│           └── <copy the complete final V4 package here>
+│       └── ecg_transition_v4
+│       └── README_ANALYSIS.txt
+│       └── Respiration_Analysis_Colab.ipynb
+│       └── respiration_analysis.py
+│     
 ├── scripts/
 │   ├── run_feature_extraction.sh
 │   ├── run_timing_v4.sh
