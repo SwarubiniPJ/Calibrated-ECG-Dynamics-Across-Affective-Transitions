@@ -1,4 +1,4 @@
-# Matched pseudo-boundary calibration of ECG dynamics across affective-session transitions
+# Control-calibrated ECG analysis reveals asymmetric cardiovascular dynamics across affective-video transitions
 
 This repository contains the feature-engineering, statistical-analysis, validation, and manuscript-figure code for a participant-aware analysis of ECG-derived cardiovascular dynamics around affective video-session boundaries.
 
