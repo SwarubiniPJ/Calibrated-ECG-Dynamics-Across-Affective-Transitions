@@ -1,0 +1,26 @@
+{
+  "filter": {
+    "family": "Butterworth",
+    "order": 2,
+    "passband_hz": [
+      0.04,
+      0.4
+    ],
+    "zero_phase": true,
+    "processing": "within each video session"
+  },
+  "rate": "60 / median inter-peak interval",
+  "rate_band_bpm": [
+    5,
+    24
+  ],
+  "peak_prominence_fraction": 0.15,
+  "min_peaks": 4,
+  "max_interval_cv": 0.5,
+  "min_periodicity": -1.0,
+  "min_passing_windows_per_side": 5,
+  "bootstrap": 5000,
+  "seed": 42,
+  "reference_paper": "10.1007/s44163-026-02650-w",
+  "caution": "published passband matched; exact filter family/order/implementation not specified in article"
+}
