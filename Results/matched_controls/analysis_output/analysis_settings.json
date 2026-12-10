@@ -1,1 +1,20 @@
-
+{
+  "input": "upload/Nature_Timing_Validated_Results_V4(3).zip",
+  "windows": [
+    30,
+    45,
+    60
+  ],
+  "rr_threshold_pct": 20,
+  "representation": "reduced",
+  "search": "post_only",
+  "detector": "CovIC",
+  "seed": 20261204,
+  "bootstrap": 10000,
+  "sign_flips": 10000,
+  "interval": "unadjusted participant percentile bootstrap on participant-averaged paired differences",
+  "pvalues": "unadjusted two-sided participant sign-flip Monte Carlo; validity requires sign symmetry/exchangeability",
+  "calibration": "pseudo-block cross-fitting, not participant-held-out; policies applied to saved scores without refitting feature or covariance models",
+  "control": "stable A or stable NA video without boundary, does not control video change, orienting, or clip content",
+  "original_pooled_thresholds_reproduced": true
+}

@@ -1,0 +1,7 @@
+Window_sec,Condition,Subjects,Unique_blocks,Matched_uses,Unique_blocks_per_subject_median,Unique_blocks_per_subject_min,Unique_blocks_per_subject_max,Reuse_per_block_median,Reuse_per_block_min,Reuse_per_block_max
+30,A,19,190,1330,10.00000000,10,10,7.00000000,7,7
+30,NA,19,95,665,5.00000000,5,5,7.00000000,7,7
+45,A,19,171,1197,9.00000000,9,9,7.00000000,7,7
+45,NA,19,57,399,3.00000000,3,3,7.00000000,7,7
+60,A,19,152,1064,8.00000000,8,8,7.00000000,7,7
+60,NA,19,57,399,3.00000000,3,3,7.00000000,7,7
