@@ -1,0 +1,20 @@
+\begin{table}[htbp]
+\centering
+\caption{Participant-level cardiovascular change-magnitude differences between transition directions.}
+\label{tab:canonical_primary}
+\small
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrlll}\hline
+Outcome & Window (s) & NA-to-A & A-to-NA & Difference & 95\% CI & Exact $P$ & Holm $P$ \\
+\hline
+Mean absolute standardized change & 30 & 0.684 & 1.303 & 0.620 & 0.227 to 1.130 & 0.000645 & 0.000679 \\
+Mean absolute standardized change & 45 & 0.796 & 1.589 & 0.794 & 0.300 to 1.425 & 0.000168 & 0.000504 \\
+Mean absolute standardized change & 60 & 0.946 & 2.198 & 1.252 & 0.264 to 2.698 & 0.000340 & 0.000679 \\
+Mahalanobis magnitude & 30 & 0.627 & 1.237 & 0.610 & 0.234 to 1.090 & 0.000343 & 0.000687 \\
+Mahalanobis magnitude & 45 & 0.342 & 0.684 & 0.342 & 0.139 to 0.590 & 0.000179 & 0.000538 \\
+Mahalanobis magnitude & 60 & 0.178 & 0.474 & 0.297 & 0.066 to 0.633 & 0.002144 & 0.002144 \\
+\hline\end{tabular}}
+\vspace{0.2cm}
+\parbox{0.97\textwidth}{\footnotesize\textit{Note.} All analyses included 19 participants. The difference is the participant-level mean A-to-NA minus NA-to-A contrast. Confidence intervals are unadjusted percentile participant-bootstrap intervals based on 10,000 resamples. Exact two-sided sign-flip $P$ values enumerate all $2^{19}$ sign assignments; interpretation requires appropriate sign symmetry or exchangeability under the null. Saved boundary observations and representations were reused without refitting the pipeline. A, anxiety-labelled; NA, non-anxiety-labelled; CI, confidence interval.}
+\parbox{0.97\textwidth}{\footnotesize Holm adjustment is applied across the three window durations separately for each outcome.}
+\end{table}

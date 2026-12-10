@@ -1,0 +1,32 @@
+\begin{table}[htbp]
+\centering
+\caption{Direction-associated Mahalanobis magnitude contrast across feature representations.}
+\label{tab:canonical_s4}
+\small
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrlll}\hline
+Representation & Window (s) & NA-to-A & A-to-NA & Difference & 95\% CI & Exact $P$ & Holm $P$ \\
+\hline
+All 23 features & 30 & 0.870 & 1.693 & 0.823 & 0.292 to 1.535 & 0.000053 & 0.000961 \\
+All 23 features & 45 & 0.609 & 1.231 & 0.623 & 0.203 to 1.218 & 0.000259 & 0.004150 \\
+All 23 features & 60 & 0.325 & 0.860 & 0.535 & 0.096 to 1.144 & 0.002052 & 0.020523 \\
+Reduced direct & 30 & 0.627 & 1.237 & 0.610 & 0.234 to 1.090 & 0.000343 & 0.004807 \\
+Reduced direct & 45 & 0.342 & 0.684 & 0.342 & 0.139 to 0.590 & 0.000179 & 0.003048 \\
+Reduced direct & 60 & 0.178 & 0.474 & 0.297 & 0.066 to 0.633 & 0.002144 & 0.020523 \\
+Heart rate/RR & 30 & 0.971 & 1.339 & 0.367 & 0.124 to 0.651 & 0.007122 & 0.035610 \\
+Heart rate/RR & 45 & 1.112 & 1.643 & 0.531 & 0.170 to 0.957 & 0.007633 & 0.035610 \\
+Heart rate/RR & 60 & 1.049 & 1.951 & 0.902 & 0.159 to 2.186 & 0.005306 & 0.033630 \\
+HRV & 30 & 1.777 & 2.509 & 0.732 & 0.368 to 1.207 & 0.000290 & 0.004349 \\
+HRV & 45 & 1.932 & 2.740 & 0.809 & 0.429 to 1.249 & 0.000397 & 0.005157 \\
+HRV & 60 & 1.989 & 2.793 & 0.804 & 0.380 to 1.315 & 0.001068 & 0.012817 \\
+ECG morphology & 30 & 0.193 & 0.736 & 0.543 & 0.093 to 1.205 & 0.008736 & 0.035610 \\
+ECG morphology & 45 & 0.120 & 0.473 & 0.353 & 0.073 to 0.774 & 0.004650 & 0.033630 \\
+ECG morphology & 60 & 0.082 & 0.415 & 0.333 & 0.040 to 0.718 & 0.020329 & 0.035610 \\
+Independent PCA & 30 & 1.065 & 1.708 & 0.643 & 0.254 to 1.105 & 0.001278 & 0.014057 \\
+Independent PCA & 45 & 0.967 & 1.478 & 0.511 & 0.181 to 0.919 & 0.004204 & 0.033630 \\
+Independent PCA & 60 & 1.130 & 1.778 & 0.648 & 0.172 to 1.253 & 0.007580 & 0.035610 \\
+\hline\end{tabular}}
+\vspace{0.2cm}
+\parbox{0.97\textwidth}{\footnotesize\textit{Note.} All analyses included 19 participants. The difference is the participant-level mean A-to-NA minus NA-to-A contrast. Confidence intervals are unadjusted percentile participant-bootstrap intervals based on 10,000 resamples. Exact two-sided sign-flip $P$ values enumerate all $2^{19}$ sign assignments; interpretation requires appropriate sign symmetry or exchangeability under the null. Saved boundary observations and representations were reused without refitting the pipeline. A, anxiety-labelled; NA, non-anxiety-labelled; CI, confidence interval.}
+\parbox{0.97\textwidth}{\footnotesize Holm adjustment is applied across the 18 representation-by-window tests for Mahalanobis magnitude.}
+\end{table}

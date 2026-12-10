@@ -1,0 +1,50 @@
+% Requires \usepackage{longtable}; replace the existing Table S5, not append.
+\begingroup\small
+\begin{longtable}{llrllll}
+\caption{Direction-associated magnitude differences across representations and both outcomes.}\label{tab:canonical_s5}\\
+\hline Outcome & Representation & Window (s) & Difference & 95\% CI & Exact $P$ & Holm $P$ \\
+\hline\endfirsthead
+\hline Outcome & Representation & Window (s) & Difference & 95\% CI & Exact $P$ & Holm $P$ \\
+\hline\endhead
+Mahalanobis & All 23 features & 30 & 0.823 & 0.292 to 1.535 & 0.000053 & 0.000961 \\
+Mahalanobis & All 23 features & 45 & 0.623 & 0.203 to 1.218 & 0.000259 & 0.004150 \\
+Mahalanobis & All 23 features & 60 & 0.535 & 0.096 to 1.144 & 0.002052 & 0.020523 \\
+Mahalanobis & Reduced direct & 30 & 0.610 & 0.234 to 1.090 & 0.000343 & 0.004807 \\
+Mahalanobis & Reduced direct & 45 & 0.342 & 0.139 to 0.590 & 0.000179 & 0.003048 \\
+Mahalanobis & Reduced direct & 60 & 0.297 & 0.066 to 0.633 & 0.002144 & 0.020523 \\
+Mahalanobis & Heart rate/RR & 30 & 0.367 & 0.124 to 0.651 & 0.007122 & 0.035610 \\
+Mahalanobis & Heart rate/RR & 45 & 0.531 & 0.170 to 0.957 & 0.007633 & 0.035610 \\
+Mahalanobis & Heart rate/RR & 60 & 0.902 & 0.159 to 2.186 & 0.005306 & 0.033630 \\
+Mahalanobis & HRV & 30 & 0.732 & 0.368 to 1.207 & 0.000290 & 0.004349 \\
+Mahalanobis & HRV & 45 & 0.809 & 0.429 to 1.249 & 0.000397 & 0.005157 \\
+Mahalanobis & HRV & 60 & 0.804 & 0.380 to 1.315 & 0.001068 & 0.012817 \\
+Mahalanobis & ECG morphology & 30 & 0.543 & 0.093 to 1.205 & 0.008736 & 0.035610 \\
+Mahalanobis & ECG morphology & 45 & 0.353 & 0.073 to 0.774 & 0.004650 & 0.033630 \\
+Mahalanobis & ECG morphology & 60 & 0.333 & 0.040 to 0.718 & 0.020329 & 0.035610 \\
+Mahalanobis & Independent PCA & 30 & 0.643 & 0.254 to 1.105 & 0.001278 & 0.014057 \\
+Mahalanobis & Independent PCA & 45 & 0.511 & 0.181 to 0.919 & 0.004204 & 0.033630 \\
+Mahalanobis & Independent PCA & 60 & 0.648 & 0.172 to 1.253 & 0.007580 & 0.035610 \\
+MASC & All 23 features & 30 & 0.638 & 0.202 to 1.237 & 0.000099 & 0.001785 \\
+MASC & All 23 features & 45 & 0.726 & 0.238 to 1.343 & 0.000309 & 0.004944 \\
+MASC & All 23 features & 60 & 1.018 & 0.217 to 2.051 & 0.001343 & 0.016113 \\
+MASC & Reduced direct & 30 & 0.620 & 0.227 to 1.130 & 0.000645 & 0.009026 \\
+MASC & Reduced direct & 45 & 0.794 & 0.300 to 1.425 & 0.000168 & 0.002853 \\
+MASC & Reduced direct & 60 & 1.252 & 0.264 to 2.698 & 0.000340 & 0.005093 \\
+MASC & Heart rate/RR & 30 & 0.233 & 0.052 to 0.417 & 0.023708 & 0.094833 \\
+MASC & Heart rate/RR & 45 & 0.278 & 0.061 to 0.511 & 0.027370 & 0.094833 \\
+MASC & Heart rate/RR & 60 & 0.398 & 0.065 to 0.872 & 0.030594 & 0.094833 \\
+MASC & HRV & 30 & 0.214 & 0.058 to 0.412 & 0.012188 & 0.069351 \\
+MASC & HRV & 45 & 0.257 & 0.071 to 0.497 & 0.011559 & 0.069351 \\
+MASC & HRV & 60 & 0.257 & 0.057 to 0.510 & 0.024086 & 0.094833 \\
+MASC & ECG morphology & 30 & 1.824 & 0.277 to 4.029 & 0.008282 & 0.068218 \\
+MASC & ECG morphology & 45 & 2.036 & 0.431 to 4.231 & 0.004139 & 0.041389 \\
+MASC & ECG morphology & 60 & 3.056 & 0.378 to 6.363 & 0.007580 & 0.068218 \\
+MASC & Independent PCA & 30 & 0.416 & 0.183 to 0.687 & 0.000996 & 0.012943 \\
+MASC & Independent PCA & 45 & 0.402 & 0.163 to 0.677 & 0.003658 & 0.040241 \\
+MASC & Independent PCA & 60 & 0.412 & 0.132 to 0.735 & 0.007851 & 0.068218 \\
+\hline
+\end{longtable}
+\vspace{0.2cm}
+\parbox{0.97\textwidth}{\footnotesize\textit{Note.} All analyses included 19 participants. The difference is the participant-level mean A-to-NA minus NA-to-A contrast. Confidence intervals are unadjusted percentile participant-bootstrap intervals based on 10,000 resamples. Exact two-sided sign-flip $P$ values enumerate all $2^{19}$ sign assignments; interpretation requires appropriate sign symmetry or exchangeability under the null. Saved boundary observations and representations were reused without refitting the pipeline. A, anxiety-labelled; NA, non-anxiety-labelled; CI, confidence interval.}
+\parbox{0.97\textwidth}{\footnotesize Holm adjustment is performed across 18 representation-by-window tests separately for each outcome. MASC, mean absolute standardized change.}
+\endgroup

@@ -1,1 +1,685 @@
-
+Window_sec,Representation,Outcome,Subject,NA_to_A,A_to_NA,Difference
+30,all23,Mahalanobis magnitude,A101,0.668931382,0.809892899,0.140961517
+30,all23,Mahalanobis magnitude,A102,1.099941281,1.132424378,0.032483097
+30,all23,Mahalanobis magnitude,A103,0.864256073,1.068195900,0.203939827
+30,all23,Mahalanobis magnitude,A104,0.836326696,0.937284721,0.100958025
+30,all23,Mahalanobis magnitude,A105,0.918673285,1.724959232,0.806285947
+30,all23,Mahalanobis magnitude,A106,0.730571521,1.086166388,0.355594867
+30,all23,Mahalanobis magnitude,A107,0.832629666,1.320037360,0.487407693
+30,all23,Mahalanobis magnitude,A108,1.192070434,1.682069436,0.489999002
+30,all23,Mahalanobis magnitude,A109,0.818763704,0.852696828,0.033933124
+30,all23,Mahalanobis magnitude,A110,0.853418002,1.329920571,0.476502569
+30,all23,Mahalanobis magnitude,A111,0.898716015,2.402304408,1.503588393
+30,all23,Mahalanobis magnitude,A113,0.766222973,2.447527633,1.681304660
+30,all23,Mahalanobis magnitude,A114,0.792387406,0.853274066,0.060886660
+30,all23,Mahalanobis magnitude,A115,0.627767014,4.018651679,3.390884665
+30,all23,Mahalanobis magnitude,A116,0.803687442,0.918283562,0.114596120
+30,all23,Mahalanobis magnitude,A118,0.495170379,0.520152802,0.024982423
+30,all23,Mahalanobis magnitude,A119,0.868996906,0.754921586,-0.114075320
+30,all23,Mahalanobis magnitude,A120,0.924120231,1.167475733,0.243355503
+30,all23,Mahalanobis magnitude,A121,1.538519895,7.138066260,5.599546365
+30,all23,Mean absolute standardized change,A101,0.481098197,0.550402724,0.069304526
+30,all23,Mean absolute standardized change,A102,0.798759973,0.856014544,0.057254571
+30,all23,Mean absolute standardized change,A103,0.680392629,0.779304832,0.098912203
+30,all23,Mean absolute standardized change,A104,0.708388391,0.794757105,0.086368714
+30,all23,Mean absolute standardized change,A105,0.623088958,1.569792177,0.946703218
+30,all23,Mean absolute standardized change,A106,0.615970191,0.805307592,0.189337401
+30,all23,Mean absolute standardized change,A107,0.573706467,1.018102204,0.444395737
+30,all23,Mean absolute standardized change,A108,1.125271125,1.332372677,0.207101552
+30,all23,Mean absolute standardized change,A109,0.665396299,0.678195480,0.012799181
+30,all23,Mean absolute standardized change,A110,0.680754704,1.138241621,0.457486917
+30,all23,Mean absolute standardized change,A111,0.712661692,1.333961516,0.621299825
+30,all23,Mean absolute standardized change,A113,0.624722353,1.885229303,1.260506950
+30,all23,Mean absolute standardized change,A114,0.686106855,0.755722774,0.069615919
+30,all23,Mean absolute standardized change,A115,0.496241639,3.156797070,2.660555431
+30,all23,Mean absolute standardized change,A116,0.607348582,0.747309957,0.139961375
+30,all23,Mean absolute standardized change,A118,0.395376537,0.421673771,0.026297234
+30,all23,Mean absolute standardized change,A119,0.714449630,0.606525344,-0.107924286
+30,all23,Mean absolute standardized change,A120,0.755799758,0.788777981,0.032978223
+30,all23,Mean absolute standardized change,A121,1.215407330,6.067256687,4.851849357
+30,ecg_morphology,Mahalanobis magnitude,A101,0.089790987,0.121240684,0.031449697
+30,ecg_morphology,Mahalanobis magnitude,A102,0.144463157,0.187363658,0.042900500
+30,ecg_morphology,Mahalanobis magnitude,A103,0.273126598,0.121161883,-0.151964715
+30,ecg_morphology,Mahalanobis magnitude,A104,0.161750787,0.173211023,0.011460236
+30,ecg_morphology,Mahalanobis magnitude,A105,0.075659215,1.261537019,1.185877804
+30,ecg_morphology,Mahalanobis magnitude,A106,0.167155270,0.156212273,-0.010942997
+30,ecg_morphology,Mahalanobis magnitude,A107,0.063599044,0.173204878,0.109605834
+30,ecg_morphology,Mahalanobis magnitude,A108,0.487862163,0.447394081,-0.040468082
+30,ecg_morphology,Mahalanobis magnitude,A109,0.149960290,0.184061163,0.034100872
+30,ecg_morphology,Mahalanobis magnitude,A110,0.219603131,0.280835883,0.061232752
+30,ecg_morphology,Mahalanobis magnitude,A111,0.095391922,0.923346696,0.827954774
+30,ecg_morphology,Mahalanobis magnitude,A113,0.228893597,0.372043159,0.143149562
+30,ecg_morphology,Mahalanobis magnitude,A114,0.293621176,0.302835102,0.009213927
+30,ecg_morphology,Mahalanobis magnitude,A115,0.137106880,2.607774416,2.470667536
+30,ecg_morphology,Mahalanobis magnitude,A116,0.118734054,0.157114442,0.038380388
+30,ecg_morphology,Mahalanobis magnitude,A118,0.070066383,0.111407427,0.041341044
+30,ecg_morphology,Mahalanobis magnitude,A119,0.193062675,0.167758821,-0.025303853
+30,ecg_morphology,Mahalanobis magnitude,A120,0.139636132,0.461432520,0.321796388
+30,ecg_morphology,Mahalanobis magnitude,A121,0.556949039,5.782623949,5.225674909
+30,ecg_morphology,Mean absolute standardized change,A101,0.282003416,0.378118516,0.096115100
+30,ecg_morphology,Mean absolute standardized change,A102,0.545987818,0.741568445,0.195580627
+30,ecg_morphology,Mean absolute standardized change,A103,1.086629407,0.389617490,-0.697011917
+30,ecg_morphology,Mean absolute standardized change,A104,0.637541360,0.669013814,0.031472453
+30,ecg_morphology,Mean absolute standardized change,A105,0.203398924,3.701300023,3.497901098
+30,ecg_morphology,Mean absolute standardized change,A106,0.710406658,0.627980761,-0.082425897
+30,ecg_morphology,Mean absolute standardized change,A107,0.162948761,0.649280974,0.486332213
+30,ecg_morphology,Mean absolute standardized change,A108,1.868607926,1.748392480,-0.120215446
+30,ecg_morphology,Mean absolute standardized change,A109,0.496863240,0.585318114,0.088454874
+30,ecg_morphology,Mean absolute standardized change,A110,0.805308838,1.083949080,0.278640242
+30,ecg_morphology,Mean absolute standardized change,A111,0.294918928,2.110619827,1.815700899
+30,ecg_morphology,Mean absolute standardized change,A113,0.748315486,1.502817172,0.754501687
+30,ecg_morphology,Mean absolute standardized change,A114,1.168595929,1.198317937,0.029722008
+30,ecg_morphology,Mean absolute standardized change,A115,0.484570196,9.489741504,9.005171308
+30,ecg_morphology,Mean absolute standardized change,A116,0.418053410,0.616724411,0.198671001
+30,ecg_morphology,Mean absolute standardized change,A118,0.250348536,0.427307971,0.176959434
+30,ecg_morphology,Mean absolute standardized change,A119,0.589345551,0.592148005,0.002802454
+30,ecg_morphology,Mean absolute standardized change,A120,0.550392820,1.449883052,0.899490232
+30,ecg_morphology,Mean absolute standardized change,A121,2.021685878,20.020286939,17.998601060
+30,heart_rate_rr,Mahalanobis magnitude,A101,0.729529903,1.260323514,0.530793611
+30,heart_rate_rr,Mahalanobis magnitude,A102,0.933674000,1.606500207,0.672826207
+30,heart_rate_rr,Mahalanobis magnitude,A103,0.826454512,1.226518690,0.400064178
+30,heart_rate_rr,Mahalanobis magnitude,A104,1.205977654,0.979835225,-0.226142430
+30,heart_rate_rr,Mahalanobis magnitude,A105,0.877366460,1.045352970,0.167986510
+30,heart_rate_rr,Mahalanobis magnitude,A106,1.015486166,1.141245040,0.125758874
+30,heart_rate_rr,Mahalanobis magnitude,A107,0.700866940,1.360831685,0.659964744
+30,heart_rate_rr,Mahalanobis magnitude,A108,1.406771719,2.585273805,1.178502086
+30,heart_rate_rr,Mahalanobis magnitude,A109,0.886502238,0.765670569,-0.120831669
+30,heart_rate_rr,Mahalanobis magnitude,A110,0.826686932,1.388154031,0.561467099
+30,heart_rate_rr,Mahalanobis magnitude,A111,0.781652831,1.499083851,0.717431020
+30,heart_rate_rr,Mahalanobis magnitude,A113,1.479796383,3.652595055,2.172798672
+30,heart_rate_rr,Mahalanobis magnitude,A114,1.012306761,0.832895701,-0.179411060
+30,heart_rate_rr,Mahalanobis magnitude,A115,0.869871226,1.368876643,0.499005417
+30,heart_rate_rr,Mahalanobis magnitude,A116,1.010230878,1.165056420,0.154825542
+30,heart_rate_rr,Mahalanobis magnitude,A118,0.551753098,0.636484452,0.084731355
+30,heart_rate_rr,Mahalanobis magnitude,A119,1.167793852,1.003514047,-0.164279805
+30,heart_rate_rr,Mahalanobis magnitude,A120,1.044410383,0.599173726,-0.445236657
+30,heart_rate_rr,Mahalanobis magnitude,A121,1.131302482,1.318712933,0.187410451
+30,heart_rate_rr,Mean absolute standardized change,A101,0.432227873,0.876931812,0.444703939
+30,heart_rate_rr,Mean absolute standardized change,A102,0.672521712,1.401586779,0.729065067
+30,heart_rate_rr,Mean absolute standardized change,A103,0.719752796,1.007633528,0.287880732
+30,heart_rate_rr,Mean absolute standardized change,A104,1.022888931,0.749175795,-0.273713136
+30,heart_rate_rr,Mean absolute standardized change,A105,0.590312041,0.600659215,0.010347174
+30,heart_rate_rr,Mean absolute standardized change,A106,0.489334098,0.658366723,0.169032625
+30,heart_rate_rr,Mean absolute standardized change,A107,0.408174962,1.188189112,0.780014150
+30,heart_rate_rr,Mean absolute standardized change,A108,0.792058336,1.518375169,0.726316833
+30,heart_rate_rr,Mean absolute standardized change,A109,0.721629532,0.552100371,-0.169529161
+30,heart_rate_rr,Mean absolute standardized change,A110,0.392777168,0.955565693,0.562788524
+30,heart_rate_rr,Mean absolute standardized change,A111,0.581320044,0.828977966,0.247657921
+30,heart_rate_rr,Mean absolute standardized change,A113,0.767133822,1.796758892,1.029625070
+30,heart_rate_rr,Mean absolute standardized change,A114,0.831329954,0.538814195,-0.292515760
+30,heart_rate_rr,Mean absolute standardized change,A115,0.562646356,1.011335470,0.448689114
+30,heart_rate_rr,Mean absolute standardized change,A116,0.924726856,0.827299924,-0.097426931
+30,heart_rate_rr,Mean absolute standardized change,A118,0.339755751,0.496291186,0.156535435
+30,heart_rate_rr,Mean absolute standardized change,A119,0.965989938,0.684065699,-0.281924239
+30,heart_rate_rr,Mean absolute standardized change,A120,0.689015320,0.384821725,-0.304193595
+30,heart_rate_rr,Mean absolute standardized change,A121,0.773074291,1.029811552,0.256737261
+30,hrv,Mahalanobis magnitude,A101,1.772436129,1.641773934,-0.130662195
+30,hrv,Mahalanobis magnitude,A102,2.910626642,2.389642659,-0.520983983
+30,hrv,Mahalanobis magnitude,A103,1.698939844,2.553119792,0.854179948
+30,hrv,Mahalanobis magnitude,A104,1.452367711,2.291624868,0.839257157
+30,hrv,Mahalanobis magnitude,A105,2.378747272,2.946147344,0.567400071
+30,hrv,Mahalanobis magnitude,A106,1.680659032,3.704323695,2.023664663
+30,hrv,Mahalanobis magnitude,A107,1.958373312,3.268850501,1.310477189
+30,hrv,Mahalanobis magnitude,A108,1.801400419,2.115834962,0.314434544
+30,hrv,Mahalanobis magnitude,A109,1.691973222,1.633602389,-0.058370833
+30,hrv,Mahalanobis magnitude,A110,1.891582542,2.928548686,1.036966144
+30,hrv,Mahalanobis magnitude,A111,2.150652845,3.002860507,0.852207663
+30,hrv,Mahalanobis magnitude,A113,1.696431862,5.632869721,3.936437858
+30,hrv,Mahalanobis magnitude,A114,1.476125492,2.009320545,0.533195054
+30,hrv,Mahalanobis magnitude,A115,1.291883849,2.104948032,0.813064183
+30,hrv,Mahalanobis magnitude,A116,1.534956763,1.882942659,0.347985896
+30,hrv,Mahalanobis magnitude,A118,0.903902329,1.175776556,0.271874227
+30,hrv,Mahalanobis magnitude,A119,1.687316112,1.875342968,0.188026856
+30,hrv,Mahalanobis magnitude,A120,1.473195185,1.642146569,0.168951384
+30,hrv,Mahalanobis magnitude,A121,2.313622098,2.876811854,0.563189756
+30,hrv,Mean absolute standardized change,A101,0.601008223,0.500491041,-0.100517183
+30,hrv,Mean absolute standardized change,A102,0.977745326,0.685915829,-0.291829497
+30,hrv,Mean absolute standardized change,A103,0.460874170,0.879011545,0.418137375
+30,hrv,Mean absolute standardized change,A104,0.612770014,0.876620964,0.263850949
+30,hrv,Mean absolute standardized change,A105,0.846591024,0.907843654,0.061252630
+30,hrv,Mean absolute standardized change,A106,0.621516997,0.955196370,0.333679373
+30,hrv,Mean absolute standardized change,A107,0.848056781,1.131643274,0.283586494
+30,hrv,Mean absolute standardized change,A108,0.892441386,1.046861737,0.154420351
+30,hrv,Mean absolute standardized change,A109,0.726232314,0.777173792,0.050941477
+30,hrv,Mean absolute standardized change,A110,0.738468277,1.241502861,0.503034584
+30,hrv,Mean absolute standardized change,A111,0.976258760,1.156042174,0.179783414
+30,hrv,Mean absolute standardized change,A113,0.503587674,2.113298039,1.609710365
+30,hrv,Mean absolute standardized change,A114,0.384352693,0.624803766,0.240451073
+30,hrv,Mean absolute standardized change,A115,0.474408729,0.884267186,0.409858458
+30,hrv,Mean absolute standardized change,A116,0.569755220,0.779273576,0.209518356
+30,hrv,Mean absolute standardized change,A118,0.491065865,0.387766081,-0.103299783
+30,hrv,Mean absolute standardized change,A119,0.672193208,0.581405532,-0.090787676
+30,hrv,Mean absolute standardized change,A120,0.886330076,0.626540552,-0.259789524
+30,hrv,Mean absolute standardized change,A121,0.996573490,1.189677034,0.193103545
+30,independent_pca,Mahalanobis magnitude,A101,0.707521617,1.106835506,0.399313889
+30,independent_pca,Mahalanobis magnitude,A102,1.482677779,1.427574389,-0.055103390
+30,independent_pca,Mahalanobis magnitude,A103,1.144786046,1.408990565,0.264204519
+30,independent_pca,Mahalanobis magnitude,A104,1.048350850,1.113869459,0.065518608
+30,independent_pca,Mahalanobis magnitude,A105,1.272566279,1.372220113,0.099653834
+30,independent_pca,Mahalanobis magnitude,A106,1.009258933,1.499770762,0.490511829
+30,independent_pca,Mahalanobis magnitude,A107,1.086497132,1.854878843,0.768381711
+30,independent_pca,Mahalanobis magnitude,A108,1.301002685,2.005729285,0.704726600
+30,independent_pca,Mahalanobis magnitude,A109,0.975737060,1.068997710,0.093260649
+30,independent_pca,Mahalanobis magnitude,A110,0.976501010,1.665485309,0.688984299
+30,independent_pca,Mahalanobis magnitude,A111,1.095670111,2.012804017,0.917133906
+30,independent_pca,Mahalanobis magnitude,A113,0.878342548,3.190147697,2.311805149
+30,independent_pca,Mahalanobis magnitude,A114,0.959020992,0.859473658,-0.099547334
+30,independent_pca,Mahalanobis magnitude,A115,0.721178742,3.149077098,2.427898356
+30,independent_pca,Mahalanobis magnitude,A116,1.151069300,1.253543924,0.102474624
+30,independent_pca,Mahalanobis magnitude,A118,0.639930007,0.674955181,0.035025174
+30,independent_pca,Mahalanobis magnitude,A119,1.113514790,0.898056539,-0.215458252
+30,independent_pca,Mahalanobis magnitude,A120,1.077521134,0.989884009,-0.087637125
+30,independent_pca,Mahalanobis magnitude,A121,1.598509409,4.907955393,3.309445984
+30,independent_pca,Mean absolute standardized change,A101,0.499102813,0.787750773,0.288647960
+30,independent_pca,Mean absolute standardized change,A102,1.072305843,1.014369482,-0.057936362
+30,independent_pca,Mean absolute standardized change,A103,0.728147971,1.023927354,0.295779383
+30,independent_pca,Mean absolute standardized change,A104,0.744170580,0.862163987,0.117993407
+30,independent_pca,Mean absolute standardized change,A105,0.977973570,1.010772758,0.032799188
+30,independent_pca,Mean absolute standardized change,A106,0.740476133,1.123352211,0.382876078
+30,independent_pca,Mean absolute standardized change,A107,0.794485659,1.259728300,0.465242642
+30,independent_pca,Mean absolute standardized change,A108,1.031438616,1.526681849,0.495243233
+30,independent_pca,Mean absolute standardized change,A109,0.732078562,0.733357018,0.001278456
+30,independent_pca,Mean absolute standardized change,A110,0.712913992,1.245731285,0.532817293
+30,independent_pca,Mean absolute standardized change,A111,0.825629812,1.435956084,0.610326271
+30,independent_pca,Mean absolute standardized change,A113,0.632257945,2.372969063,1.740711118
+30,independent_pca,Mean absolute standardized change,A114,0.688200607,0.688911690,0.000711083
+30,independent_pca,Mean absolute standardized change,A115,0.562285845,2.072914241,1.510628396
+30,independent_pca,Mean absolute standardized change,A116,0.825961247,0.950778104,0.124816858
+30,independent_pca,Mean absolute standardized change,A118,0.416982051,0.487794281,0.070812231
+30,independent_pca,Mean absolute standardized change,A119,0.845432449,0.676899339,-0.168533110
+30,independent_pca,Mean absolute standardized change,A120,0.734239002,0.628025737,-0.106213265
+30,independent_pca,Mean absolute standardized change,A121,1.091320888,2.659896851,1.568575963
+30,reduced,Mahalanobis magnitude,A101,0.458496673,0.609804347,0.151307674
+30,reduced,Mahalanobis magnitude,A102,0.703618237,0.853757258,0.150139021
+30,reduced,Mahalanobis magnitude,A103,0.669518395,0.680181660,0.010663265
+30,reduced,Mahalanobis magnitude,A104,0.624711078,0.643220821,0.018509743
+30,reduced,Mahalanobis magnitude,A105,0.556029378,1.502417470,0.946388092
+30,reduced,Mahalanobis magnitude,A106,0.459317042,0.616320507,0.157003465
+30,reduced,Mahalanobis magnitude,A107,0.544134545,0.959402564,0.415268019
+30,reduced,Mahalanobis magnitude,A108,0.857520042,1.261429269,0.403909227
+30,reduced,Mahalanobis magnitude,A109,0.640730502,0.618259714,-0.022470788
+30,reduced,Mahalanobis magnitude,A110,0.609708939,0.948937318,0.339228378
+30,reduced,Mahalanobis magnitude,A111,0.626664724,1.959348635,1.332683910
+30,reduced,Mahalanobis magnitude,A113,0.611845778,1.679964559,1.068118781
+30,reduced,Mahalanobis magnitude,A114,0.620342139,0.654128447,0.033786308
+30,reduced,Mahalanobis magnitude,A115,0.457693388,3.674652502,3.216959114
+30,reduced,Mahalanobis magnitude,A116,0.603366748,0.583994592,-0.019372156
+30,reduced,Mahalanobis magnitude,A118,0.374935511,0.366606000,-0.008329510
+30,reduced,Mahalanobis magnitude,A119,0.650647227,0.583628896,-0.067018331
+30,reduced,Mahalanobis magnitude,A120,0.679794642,0.954946306,0.275151664
+30,reduced,Mahalanobis magnitude,A121,1.163052907,4.354173947,3.191121040
+30,reduced,Mean absolute standardized change,A101,0.460713125,0.607181746,0.146468621
+30,reduced,Mean absolute standardized change,A102,0.719146739,0.909518679,0.190371941
+30,reduced,Mean absolute standardized change,A103,0.699196769,0.744805572,0.045608804
+30,reduced,Mean absolute standardized change,A104,0.712530778,0.703045869,-0.009484909
+30,reduced,Mean absolute standardized change,A105,0.571832797,2.279176047,1.707343250
+30,reduced,Mean absolute standardized change,A106,0.515349653,0.648137359,0.132787706
+30,reduced,Mean absolute standardized change,A107,0.542000636,1.046175744,0.504175109
+30,reduced,Mean absolute standardized change,A108,0.924167090,1.334916502,0.410749412
+30,reduced,Mean absolute standardized change,A109,0.734983667,0.699693873,-0.035289794
+30,reduced,Mean absolute standardized change,A110,0.700417601,1.139659886,0.439242285
+30,reduced,Mean absolute standardized change,A111,0.697462296,1.586496873,0.889034577
+30,reduced,Mean absolute standardized change,A113,0.767114995,1.814147024,1.047032029
+30,reduced,Mean absolute standardized change,A114,0.725625972,0.716713723,-0.008912250
+30,reduced,Mean absolute standardized change,A115,0.500016607,4.573733796,4.073717189
+30,reduced,Mean absolute standardized change,A116,0.634807812,0.625403762,-0.009404050
+30,reduced,Mean absolute standardized change,A118,0.420351312,0.409156155,-0.011195157
+30,reduced,Mean absolute standardized change,A119,0.745379989,0.678660015,-0.066719974
+30,reduced,Mean absolute standardized change,A120,0.771030053,0.822749653,0.051719600
+30,reduced,Mean absolute standardized change,A121,1.146637778,3.425913665,2.279275887
+45,all23,Mahalanobis magnitude,A101,0.420609393,0.603369630,0.182760237
+45,all23,Mahalanobis magnitude,A102,0.845782987,0.728836210,-0.116946777
+45,all23,Mahalanobis magnitude,A103,0.595204285,0.739508984,0.144304699
+45,all23,Mahalanobis magnitude,A104,0.588677151,0.733175211,0.144498061
+45,all23,Mahalanobis magnitude,A105,0.647159849,0.753809784,0.106649935
+45,all23,Mahalanobis magnitude,A106,0.516478979,0.740577210,0.224098230
+45,all23,Mahalanobis magnitude,A107,0.624193276,0.945735225,0.321541949
+45,all23,Mahalanobis magnitude,A108,0.844594023,1.355777355,0.511183332
+45,all23,Mahalanobis magnitude,A109,0.533805919,0.566540697,0.032734778
+45,all23,Mahalanobis magnitude,A110,0.590255939,0.932532161,0.342276222
+45,all23,Mahalanobis magnitude,A111,0.562014579,2.084131178,1.522116598
+45,all23,Mahalanobis magnitude,A113,0.511316761,1.841795417,1.330478655
+45,all23,Mahalanobis magnitude,A114,0.631474645,0.608319723,-0.023154922
+45,all23,Mahalanobis magnitude,A115,0.458131399,2.326483287,1.868351888
+45,all23,Mahalanobis magnitude,A116,0.570090591,0.705331580,0.135240989
+45,all23,Mahalanobis magnitude,A118,0.312086335,0.356409884,0.044323548
+45,all23,Mahalanobis magnitude,A119,0.617302542,0.528559837,-0.088742705
+45,all23,Mahalanobis magnitude,A120,0.688900975,0.883706261,0.194805286
+45,all23,Mahalanobis magnitude,A121,1.005530500,5.959382925,4.953852426
+45,all23,Mean absolute standardized change,A101,0.537927424,0.632381649,0.094454225
+45,all23,Mean absolute standardized change,A102,1.006645912,1.046839031,0.040193119
+45,all23,Mean absolute standardized change,A103,0.778152939,0.880388564,0.102235625
+45,all23,Mean absolute standardized change,A104,0.815820691,0.995290489,0.179469799
+45,all23,Mean absolute standardized change,A105,0.821563394,1.318646492,0.497083098
+45,all23,Mean absolute standardized change,A106,0.698118319,0.901305031,0.203186712
+45,all23,Mean absolute standardized change,A107,0.660399841,1.174103771,0.513703930
+45,all23,Mean absolute standardized change,A108,1.258715695,1.697437100,0.438721405
+45,all23,Mean absolute standardized change,A109,0.758442842,0.770494557,0.012051715
+45,all23,Mean absolute standardized change,A110,0.831321379,1.314375957,0.483054578
+45,all23,Mean absolute standardized change,A111,0.731490106,1.660867872,0.929377766
+45,all23,Mean absolute standardized change,A113,0.625247292,3.235582056,2.610334763
+45,all23,Mean absolute standardized change,A114,0.895962325,0.875865013,-0.020097312
+45,all23,Mean absolute standardized change,A115,0.596787078,3.550467134,2.953680055
+45,all23,Mean absolute standardized change,A116,0.718806075,0.916357373,0.197551298
+45,all23,Mean absolute standardized change,A118,0.409459065,0.480215974,0.070756909
+45,all23,Mean absolute standardized change,A119,0.849317757,0.659057229,-0.190260528
+45,all23,Mean absolute standardized change,A120,0.936409970,0.988294929,0.051884959
+45,all23,Mean absolute standardized change,A121,1.277242423,5.897512449,4.620270026
+45,ecg_morphology,Mahalanobis magnitude,A101,0.060763198,0.070277074,0.009513877
+45,ecg_morphology,Mahalanobis magnitude,A102,0.085893908,0.163962911,0.078069003
+45,ecg_morphology,Mahalanobis magnitude,A103,0.180600820,0.092469156,-0.088131664
+45,ecg_morphology,Mahalanobis magnitude,A104,0.097709298,0.128010497,0.030301199
+45,ecg_morphology,Mahalanobis magnitude,A105,0.127268978,0.353186827,0.225917849
+45,ecg_morphology,Mahalanobis magnitude,A106,0.107945664,0.095665744,-0.012279920
+45,ecg_morphology,Mahalanobis magnitude,A107,0.039397741,0.087032251,0.047634510
+45,ecg_morphology,Mahalanobis magnitude,A108,0.282018146,0.283676643,0.001658497
+45,ecg_morphology,Mahalanobis magnitude,A109,0.114607080,0.147728931,0.033121851
+45,ecg_morphology,Mahalanobis magnitude,A110,0.139824885,0.153270901,0.013446016
+45,ecg_morphology,Mahalanobis magnitude,A111,0.052120990,0.874487027,0.822366037
+45,ecg_morphology,Mahalanobis magnitude,A113,0.054961389,0.603006477,0.548045088
+45,ecg_morphology,Mahalanobis magnitude,A114,0.199174329,0.198887910,-0.000286419
+45,ecg_morphology,Mahalanobis magnitude,A115,0.087120487,1.375962836,1.288842349
+45,ecg_morphology,Mahalanobis magnitude,A116,0.084463759,0.107364879,0.022901121
+45,ecg_morphology,Mahalanobis magnitude,A118,0.050094851,0.086414395,0.036319544
+45,ecg_morphology,Mahalanobis magnitude,A119,0.122601566,0.107883911,-0.014717655
+45,ecg_morphology,Mahalanobis magnitude,A120,0.103978638,0.330627154,0.226648516
+45,ecg_morphology,Mahalanobis magnitude,A121,0.286294892,3.724377540,3.438082648
+45,ecg_morphology,Mean absolute standardized change,A101,0.321570774,0.410422945,0.088852170
+45,ecg_morphology,Mean absolute standardized change,A102,0.569327479,1.103756523,0.534429044
+45,ecg_morphology,Mean absolute standardized change,A103,1.134899013,0.500491399,-0.634407613
+45,ecg_morphology,Mean absolute standardized change,A104,0.672361832,0.813343187,0.140981355
+45,ecg_morphology,Mean absolute standardized change,A105,0.815682435,2.592477482,1.776795047
+45,ecg_morphology,Mean absolute standardized change,A106,0.756488952,0.621161615,-0.135327337
+45,ecg_morphology,Mean absolute standardized change,A107,0.172711539,0.591392533,0.418680994
+45,ecg_morphology,Mean absolute standardized change,A108,1.744880994,1.885307386,0.140426392
+45,ecg_morphology,Mean absolute standardized change,A109,0.639606466,0.798850370,0.159243903
+45,ecg_morphology,Mean absolute standardized change,A110,0.978617687,1.076054350,0.097436663
+45,ecg_morphology,Mean absolute standardized change,A111,0.309002672,3.190466703,2.881464031
+45,ecg_morphology,Mean absolute standardized change,A113,0.354296953,5.119630754,4.765333802
+45,ecg_morphology,Mean absolute standardized change,A114,1.269590167,1.255022742,-0.014567425
+45,ecg_morphology,Mean absolute standardized change,A115,0.470310885,10.543418127,10.073107242
+45,ecg_morphology,Mean absolute standardized change,A116,0.510948446,0.689619016,0.178670569
+45,ecg_morphology,Mean absolute standardized change,A118,0.290902038,0.553195466,0.262293428
+45,ecg_morphology,Mean absolute standardized change,A119,0.706192667,0.665684901,-0.040507767
+45,ecg_morphology,Mean absolute standardized change,A120,0.714828328,1.690584170,0.975755843
+45,ecg_morphology,Mean absolute standardized change,A121,1.825843615,18.841933303,17.016089688
+45,heart_rate_rr,Mahalanobis magnitude,A101,0.782320896,1.963218429,1.180897533
+45,heart_rate_rr,Mahalanobis magnitude,A102,1.040983219,1.287623219,0.246640000
+45,heart_rate_rr,Mahalanobis magnitude,A103,0.727107514,1.280795771,0.553688257
+45,heart_rate_rr,Mahalanobis magnitude,A104,1.227056902,1.759557279,0.532500377
+45,heart_rate_rr,Mahalanobis magnitude,A105,0.891759605,1.016447538,0.124687933
+45,heart_rate_rr,Mahalanobis magnitude,A106,0.928671765,1.355733298,0.427061533
+45,heart_rate_rr,Mahalanobis magnitude,A107,0.552993681,1.419390215,0.866396533
+45,heart_rate_rr,Mahalanobis magnitude,A108,1.813563608,3.795541099,1.981977491
+45,heart_rate_rr,Mahalanobis magnitude,A109,1.109125752,0.742860037,-0.366265715
+45,heart_rate_rr,Mahalanobis magnitude,A110,0.813952440,1.481627817,0.667675377
+45,heart_rate_rr,Mahalanobis magnitude,A111,0.968060046,1.620734409,0.652674362
+45,heart_rate_rr,Mahalanobis magnitude,A113,1.659204532,4.996735048,3.337530515
+45,heart_rate_rr,Mahalanobis magnitude,A114,1.549429232,0.939199785,-0.610229447
+45,heart_rate_rr,Mahalanobis magnitude,A115,1.128470731,1.435714376,0.307243645
+45,heart_rate_rr,Mahalanobis magnitude,A116,1.533115974,1.942921084,0.409805110
+45,heart_rate_rr,Mahalanobis magnitude,A118,0.584163439,0.712049291,0.127885852
+45,heart_rate_rr,Mahalanobis magnitude,A119,1.533060357,1.044696925,-0.488363432
+45,heart_rate_rr,Mahalanobis magnitude,A120,1.255656852,1.017441259,-0.238215593
+45,heart_rate_rr,Mahalanobis magnitude,A121,1.027148331,1.407847804,0.380699473
+45,heart_rate_rr,Mean absolute standardized change,A101,0.504303015,1.166401119,0.662098104
+45,heart_rate_rr,Mean absolute standardized change,A102,0.822133674,1.257233187,0.435099513
+45,heart_rate_rr,Mean absolute standardized change,A103,0.692662763,0.988276135,0.295613372
+45,heart_rate_rr,Mean absolute standardized change,A104,1.152403964,1.065172755,-0.087231209
+45,heart_rate_rr,Mean absolute standardized change,A105,0.627154627,0.566286761,-0.060867866
+45,heart_rate_rr,Mean absolute standardized change,A106,0.524516702,0.791326834,0.266810133
+45,heart_rate_rr,Mean absolute standardized change,A107,0.381650431,1.300028186,0.918377755
+45,heart_rate_rr,Mean absolute standardized change,A108,1.215223782,2.249807826,1.034584045
+45,heart_rate_rr,Mean absolute standardized change,A109,0.783261200,0.569343102,-0.213918098
+45,heart_rate_rr,Mean absolute standardized change,A110,0.465096695,1.153736878,0.688640182
+45,heart_rate_rr,Mean absolute standardized change,A111,0.649598078,0.982056601,0.332458523
+45,heart_rate_rr,Mean absolute standardized change,A113,0.961354538,2.434302190,1.472947652
+45,heart_rate_rr,Mean absolute standardized change,A114,1.134981742,0.721883147,-0.413098595
+45,heart_rate_rr,Mean absolute standardized change,A115,0.719447529,1.099668294,0.380220765
+45,heart_rate_rr,Mean absolute standardized change,A116,1.161184670,1.159344095,-0.001840576
+45,heart_rate_rr,Mean absolute standardized change,A118,0.406677838,0.474457453,0.067779615
+45,heart_rate_rr,Mean absolute standardized change,A119,1.173551485,0.715971306,-0.457580180
+45,heart_rate_rr,Mean absolute standardized change,A120,0.827967018,0.540513374,-0.287453644
+45,heart_rate_rr,Mean absolute standardized change,A121,0.772980962,1.026785982,0.253805020
+45,hrv,Mahalanobis magnitude,A101,1.626707546,1.618503940,-0.008203606
+45,hrv,Mahalanobis magnitude,A102,3.889850240,2.865556315,-1.024293925
+45,hrv,Mahalanobis magnitude,A103,1.782129532,3.176306569,1.394177036
+45,hrv,Mahalanobis magnitude,A104,1.575311986,2.176676672,0.601364686
+45,hrv,Mahalanobis magnitude,A105,2.391063948,3.659408224,1.268344276
+45,hrv,Mahalanobis magnitude,A106,2.123414997,3.401541004,1.278126008
+45,hrv,Mahalanobis magnitude,A107,2.713219185,3.903123257,1.189904072
+45,hrv,Mahalanobis magnitude,A108,1.965747690,2.866609462,0.900861772
+45,hrv,Mahalanobis magnitude,A109,1.672860950,1.545882881,-0.126978069
+45,hrv,Mahalanobis magnitude,A110,2.039237344,2.903135790,0.863898446
+45,hrv,Mahalanobis magnitude,A111,1.978060542,2.546873135,0.568812593
+45,hrv,Mahalanobis magnitude,A113,1.594335020,5.442736693,3.848401672
+45,hrv,Mahalanobis magnitude,A114,1.725917648,2.084907138,0.358989489
+45,hrv,Mahalanobis magnitude,A115,1.629979990,2.624195966,0.994215976
+45,hrv,Mahalanobis magnitude,A116,1.431082241,1.992113460,0.561031219
+45,hrv,Mahalanobis magnitude,A118,0.872013590,1.353703191,0.481689601
+45,hrv,Mahalanobis magnitude,A119,1.601147364,2.213986289,0.612838924
+45,hrv,Mahalanobis magnitude,A120,1.887360552,2.192578260,0.305217707
+45,hrv,Mahalanobis magnitude,A121,2.207136356,3.500457758,1.293321403
+45,hrv,Mean absolute standardized change,A101,0.660115920,0.520852889,-0.139263031
+45,hrv,Mean absolute standardized change,A102,1.302185227,0.930716053,-0.371469174
+45,hrv,Mean absolute standardized change,A103,0.635400808,1.025383991,0.389983182
+45,hrv,Mean absolute standardized change,A104,0.747307089,1.057146530,0.309839440
+45,hrv,Mean absolute standardized change,A105,0.905507526,0.995214218,0.089706692
+45,hrv,Mean absolute standardized change,A106,0.741267010,1.087200988,0.345933978
+45,hrv,Mean absolute standardized change,A107,1.020389579,1.412990884,0.392601305
+45,hrv,Mean absolute standardized change,A108,1.033754677,1.373347488,0.339592812
+45,hrv,Mean absolute standardized change,A109,0.807520046,0.840129756,0.032609710
+45,hrv,Mean absolute standardized change,A110,0.910266843,1.500469710,0.590202866
+45,hrv,Mean absolute standardized change,A111,0.976855502,1.178906487,0.202050985
+45,hrv,Mean absolute standardized change,A113,0.620677777,2.627424317,2.006746540
+45,hrv,Mean absolute standardized change,A114,0.609556980,0.750445259,0.140888279
+45,hrv,Mean absolute standardized change,A115,0.608916654,1.075157820,0.466241167
+45,hrv,Mean absolute standardized change,A116,0.638410475,0.928482084,0.290071609
+45,hrv,Mean absolute standardized change,A118,0.469896424,0.446125612,-0.023770812
+45,hrv,Mean absolute standardized change,A119,0.785782914,0.632029194,-0.153753720
+45,hrv,Mean absolute standardized change,A120,1.092385354,0.823725956,-0.268659399
+45,hrv,Mean absolute standardized change,A121,1.213050770,1.454771383,0.241720613
+45,independent_pca,Mahalanobis magnitude,A101,0.695220639,0.828478636,0.133257997
+45,independent_pca,Mahalanobis magnitude,A102,1.406786525,1.075954319,-0.330832206
+45,independent_pca,Mahalanobis magnitude,A103,0.689049989,1.219444260,0.530394271
+45,independent_pca,Mahalanobis magnitude,A104,1.060422984,1.249437432,0.189014448
+45,independent_pca,Mahalanobis magnitude,A105,1.040850328,1.094699978,0.053849650
+45,independent_pca,Mahalanobis magnitude,A106,0.840418528,1.267245303,0.426826775
+45,independent_pca,Mahalanobis magnitude,A107,1.001244889,1.474805367,0.473560478
+45,independent_pca,Mahalanobis magnitude,A108,1.309699296,2.239211039,0.929511743
+45,independent_pca,Mahalanobis magnitude,A109,0.843406015,0.899934760,0.056528745
+45,independent_pca,Mahalanobis magnitude,A110,0.976295650,1.621604483,0.645308833
+45,independent_pca,Mahalanobis magnitude,A111,1.041302447,1.597493437,0.556190991
+45,independent_pca,Mahalanobis magnitude,A113,0.866415632,2.739100756,1.872685124
+45,independent_pca,Mahalanobis magnitude,A114,0.880299666,0.916961135,0.036661469
+45,independent_pca,Mahalanobis magnitude,A115,0.749400360,1.903603116,1.154202755
+45,independent_pca,Mahalanobis magnitude,A116,0.982578881,1.311982404,0.329403523
+45,independent_pca,Mahalanobis magnitude,A118,0.523662689,0.486822262,-0.036840427
+45,independent_pca,Mahalanobis magnitude,A119,1.109904910,0.767268460,-0.342636450
+45,independent_pca,Mahalanobis magnitude,A120,1.089095852,0.858188141,-0.230907711
+45,independent_pca,Mahalanobis magnitude,A121,1.270719736,4.528373754,3.257654018
+45,independent_pca,Mean absolute standardized change,A101,0.611352943,0.697362441,0.086009498
+45,independent_pca,Mean absolute standardized change,A102,1.249505446,0.965519320,-0.283986126
+45,independent_pca,Mean absolute standardized change,A103,0.616357569,1.045476672,0.429119103
+45,independent_pca,Mean absolute standardized change,A104,0.935305035,1.146985625,0.211680590
+45,independent_pca,Mean absolute standardized change,A105,0.956644802,0.832380958,-0.124263844
+45,independent_pca,Mean absolute standardized change,A106,0.750928835,1.196820240,0.445891405
+45,independent_pca,Mean absolute standardized change,A107,0.869920140,1.314180536,0.444260396
+45,independent_pca,Mean absolute standardized change,A108,1.236879678,1.859389280,0.622509602
+45,independent_pca,Mean absolute standardized change,A109,0.716573940,0.820416851,0.103842911
+45,independent_pca,Mean absolute standardized change,A110,0.884573938,1.458463261,0.573889323
+45,independent_pca,Mean absolute standardized change,A111,0.906955063,1.381132878,0.474177815
+45,independent_pca,Mean absolute standardized change,A113,0.691683026,2.520382249,1.828699223
+45,independent_pca,Mean absolute standardized change,A114,0.769122027,0.849158910,0.080036883
+45,independent_pca,Mean absolute standardized change,A115,0.659858150,1.740916155,1.081058006
+45,independent_pca,Mean absolute standardized change,A116,0.780622086,1.154634550,0.374012463
+45,independent_pca,Mean absolute standardized change,A118,0.433574937,0.457221631,0.023646693
+45,independent_pca,Mean absolute standardized change,A119,0.989008598,0.702276271,-0.286732327
+45,independent_pca,Mean absolute standardized change,A120,0.938074839,0.747965255,-0.190109584
+45,independent_pca,Mean absolute standardized change,A121,1.136969942,2.889912838,1.752942896
+45,reduced,Mahalanobis magnitude,A101,0.220982520,0.371188016,0.150205496
+45,reduced,Mahalanobis magnitude,A102,0.424701388,0.422240556,-0.002460832
+45,reduced,Mahalanobis magnitude,A103,0.359766395,0.372541191,0.012774796
+45,reduced,Mahalanobis magnitude,A104,0.338590196,0.452065392,0.113475196
+45,reduced,Mahalanobis magnitude,A105,0.339415507,0.512372206,0.172956699
+45,reduced,Mahalanobis magnitude,A106,0.236104997,0.334796919,0.098691922
+45,reduced,Mahalanobis magnitude,A107,0.322554309,0.523982578,0.201428269
+45,reduced,Mahalanobis magnitude,A108,0.469661055,0.775858443,0.306197388
+45,reduced,Mahalanobis magnitude,A109,0.322033903,0.322405841,0.000371938
+45,reduced,Mahalanobis magnitude,A110,0.322003116,0.519221774,0.197218658
+45,reduced,Mahalanobis magnitude,A111,0.314132946,1.453771766,1.139638820
+45,reduced,Mahalanobis magnitude,A113,0.294932278,1.130625865,0.835693587
+45,reduced,Mahalanobis magnitude,A114,0.379272329,0.353620314,-0.025652015
+45,reduced,Mahalanobis magnitude,A115,0.267539220,1.806777385,1.539238165
+45,reduced,Mahalanobis magnitude,A116,0.341295427,0.368173780,0.026878353
+45,reduced,Mahalanobis magnitude,A118,0.178625997,0.208045317,0.029419320
+45,reduced,Mahalanobis magnitude,A119,0.362737637,0.337507420,-0.025230217
+45,reduced,Mahalanobis magnitude,A120,0.399366860,0.591372107,0.192005247
+45,reduced,Mahalanobis magnitude,A121,0.604021277,2.140834745,1.536813468
+45,reduced,Mean absolute standardized change,A101,0.479701740,0.736491690,0.256789950
+45,reduced,Mean absolute standardized change,A102,0.895270104,1.106841699,0.211571595
+45,reduced,Mean absolute standardized change,A103,0.792685432,0.839473428,0.046787996
+45,reduced,Mean absolute standardized change,A104,0.819097563,1.010082119,0.190984555
+45,reduced,Mean absolute standardized change,A105,0.909528920,1.835448545,0.925919625
+45,reduced,Mean absolute standardized change,A106,0.566090084,0.737036282,0.170946198
+45,reduced,Mean absolute standardized change,A107,0.634211090,1.143920952,0.509709861
+45,reduced,Mean absolute standardized change,A108,1.096731080,1.692890089,0.596159008
+45,reduced,Mean absolute standardized change,A109,0.823518928,0.780216960,-0.043301968
+45,reduced,Mean absolute standardized change,A110,0.859066311,1.309823544,0.450757233
+45,reduced,Mean absolute standardized change,A111,0.742722539,2.136614515,1.393891977
+45,reduced,Mean absolute standardized change,A113,0.655631288,3.805142416,3.149511128
+45,reduced,Mean absolute standardized change,A114,0.902513139,0.849239226,-0.053273914
+45,reduced,Mean absolute standardized change,A115,0.582255184,5.257757490,4.675502307
+45,reduced,Mean absolute standardized change,A116,0.772794104,0.804587391,0.031793287
+45,reduced,Mean absolute standardized change,A118,0.429914341,0.492929559,0.063015218
+45,reduced,Mean absolute standardized change,A119,0.854410717,0.767782810,-0.086627907
+45,reduced,Mean absolute standardized change,A120,0.966631005,1.101705420,0.135074415
+45,reduced,Mean absolute standardized change,A121,1.333320483,3.786002969,2.452682487
+60,all23,Mahalanobis magnitude,A101,0.210130086,0.329806731,0.119676646
+60,all23,Mahalanobis magnitude,A102,0.470977876,0.342676750,-0.128301126
+60,all23,Mahalanobis magnitude,A103,0.315623021,0.319058203,0.003435183
+60,all23,Mahalanobis magnitude,A104,0.290599771,0.348255216,0.057655445
+60,all23,Mahalanobis magnitude,A105,0.505418515,0.486770260,-0.018648255
+60,all23,Mahalanobis magnitude,A106,0.268768722,0.439720318,0.170951596
+60,all23,Mahalanobis magnitude,A107,0.296572540,0.450264558,0.153692018
+60,all23,Mahalanobis magnitude,A108,0.467003088,0.667991183,0.200988095
+60,all23,Mahalanobis magnitude,A109,0.264576267,0.286744145,0.022167878
+60,all23,Mahalanobis magnitude,A110,0.344427085,0.418807715,0.074380630
+60,all23,Mahalanobis magnitude,A111,0.267449537,0.908371126,0.640921589
+60,all23,Mahalanobis magnitude,A113,0.233793376,3.174034851,2.940241475
+60,all23,Mahalanobis magnitude,A114,0.386844111,0.365403532,-0.021440579
+60,all23,Mahalanobis magnitude,A115,0.248726168,1.474708544,1.225982376
+60,all23,Mahalanobis magnitude,A116,0.319184380,0.358728018,0.039543637
+60,all23,Mahalanobis magnitude,A118,0.140726601,0.187514699,0.046788098
+60,all23,Mahalanobis magnitude,A119,0.301519113,0.279416886,-0.022102227
+60,all23,Mahalanobis magnitude,A120,0.333363663,0.439992174,0.106628511
+60,all23,Mahalanobis magnitude,A121,0.514590097,5.066695917,4.552105820
+60,all23,Mean absolute standardized change,A101,0.649156366,0.819494204,0.170337838
+60,all23,Mean absolute standardized change,A102,1.323182923,1.078881263,-0.244301660
+60,all23,Mean absolute standardized change,A103,0.867891772,0.909435516,0.041543744
+60,all23,Mean absolute standardized change,A104,0.889373372,1.074041503,0.184668131
+60,all23,Mean absolute standardized change,A105,1.159884515,1.381770472,0.221885957
+60,all23,Mean absolute standardized change,A106,0.787103286,1.182094270,0.394990984
+60,all23,Mean absolute standardized change,A107,0.717539627,1.200327177,0.482787549
+60,all23,Mean absolute standardized change,A108,1.464565441,1.910889032,0.446323591
+60,all23,Mean absolute standardized change,A109,0.885077678,0.861635757,-0.023441921
+60,all23,Mean absolute standardized change,A110,1.038732491,1.337008348,0.298275856
+60,all23,Mean absolute standardized change,A111,0.772126918,1.575747631,0.803620713
+60,all23,Mean absolute standardized change,A113,0.660902160,8.260873111,7.599970951
+60,all23,Mean absolute standardized change,A114,1.123206769,1.021774061,-0.101432708
+60,all23,Mean absolute standardized change,A115,0.712366062,3.589557603,2.877191541
+60,all23,Mean absolute standardized change,A116,0.840397542,1.005019838,0.164622296
+60,all23,Mean absolute standardized change,A118,0.422426684,0.585334405,0.162907721
+60,all23,Mean absolute standardized change,A119,0.931109947,0.784372114,-0.146737833
+60,all23,Mean absolute standardized change,A120,0.999110835,1.120003858,0.120893022
+60,all23,Mean absolute standardized change,A121,1.421163573,7.311097604,5.889934030
+60,ecg_morphology,Mahalanobis magnitude,A101,0.030223514,0.036664931,0.006441417
+60,ecg_morphology,Mahalanobis magnitude,A102,0.054603626,0.099912729,0.045309103
+60,ecg_morphology,Mahalanobis magnitude,A103,0.104326561,0.043794289,-0.060532272
+60,ecg_morphology,Mahalanobis magnitude,A104,0.057949578,0.070109356,0.012159779
+60,ecg_morphology,Mahalanobis magnitude,A105,0.307280719,0.269170137,-0.038110581
+60,ecg_morphology,Mahalanobis magnitude,A106,0.056240779,0.054232590,-0.002008188
+60,ecg_morphology,Mahalanobis magnitude,A107,0.020149065,0.045247847,0.025098782
+60,ecg_morphology,Mahalanobis magnitude,A108,0.127958679,0.173804060,0.045845381
+60,ecg_morphology,Mahalanobis magnitude,A109,0.063182511,0.077034289,0.013851779
+60,ecg_morphology,Mahalanobis magnitude,A110,0.094038734,0.077770472,-0.016268262
+60,ecg_morphology,Mahalanobis magnitude,A111,0.027416599,0.354226685,0.326810086
+60,ecg_morphology,Mahalanobis magnitude,A113,0.027909687,2.662917336,2.635007649
+60,ecg_morphology,Mahalanobis magnitude,A114,0.129495077,0.116752586,-0.012742491
+60,ecg_morphology,Mahalanobis magnitude,A115,0.039216133,1.085815212,1.046599079
+60,ecg_morphology,Mahalanobis magnitude,A116,0.043234044,0.051258613,0.008024569
+60,ecg_morphology,Mahalanobis magnitude,A118,0.027937633,0.050984669,0.023047035
+60,ecg_morphology,Mahalanobis magnitude,A119,0.072418379,0.078383713,0.005965334
+60,ecg_morphology,Mahalanobis magnitude,A120,0.061846107,0.143957218,0.082111111
+60,ecg_morphology,Mahalanobis magnitude,A121,0.218420890,2.398052883,2.179631993
+60,ecg_morphology,Mean absolute standardized change,A101,0.367178272,0.468102033,0.100923762
+60,ecg_morphology,Mean absolute standardized change,A102,0.744237788,1.247408722,0.503170934
+60,ecg_morphology,Mean absolute standardized change,A103,1.283336837,0.532853368,-0.750483470
+60,ecg_morphology,Mean absolute standardized change,A104,0.749514229,0.889955407,0.140441179
+60,ecg_morphology,Mean absolute standardized change,A105,2.135052614,2.342971807,0.207919194
+60,ecg_morphology,Mean absolute standardized change,A106,0.733514961,0.747498034,0.013983073
+60,ecg_morphology,Mean absolute standardized change,A107,0.223787291,0.575613066,0.351825776
+60,ecg_morphology,Mean absolute standardized change,A108,1.666936238,2.283481668,0.616545430
+60,ecg_morphology,Mean absolute standardized change,A109,0.779302707,0.900523818,0.121221110
+60,ecg_morphology,Mean absolute standardized change,A110,1.135007179,0.987372900,-0.147634278
+60,ecg_morphology,Mean absolute standardized change,A111,0.302360898,2.973775122,2.671414224
+60,ecg_morphology,Mean absolute standardized change,A113,0.326599035,22.278586431,21.951987395
+60,ecg_morphology,Mean absolute standardized change,A114,1.529028266,1.394556078,-0.134472188
+60,ecg_morphology,Mean absolute standardized change,A115,0.473172301,10.282503030,9.809330729
+60,ecg_morphology,Mean absolute standardized change,A116,0.518797786,0.693462148,0.174664362
+60,ecg_morphology,Mean absolute standardized change,A118,0.333983455,0.724091150,0.390107694
+60,ecg_morphology,Mean absolute standardized change,A119,0.913807308,0.885298531,-0.028508777
+60,ecg_morphology,Mean absolute standardized change,A120,0.807916066,1.644329704,0.836413638
+60,ecg_morphology,Mean absolute standardized change,A121,2.171395142,23.405039651,21.233644508
+60,heart_rate_rr,Mahalanobis magnitude,A101,0.680244131,1.617552537,0.937308405
+60,heart_rate_rr,Mahalanobis magnitude,A102,1.311181089,0.920716984,-0.390464105
+60,heart_rate_rr,Mahalanobis magnitude,A103,0.779704296,1.087716311,0.308012016
+60,heart_rate_rr,Mahalanobis magnitude,A104,1.091484209,1.132663233,0.041179024
+60,heart_rate_rr,Mahalanobis magnitude,A105,0.836271246,0.770307163,-0.065964083
+60,heart_rate_rr,Mahalanobis magnitude,A106,0.865777727,1.415330692,0.549552964
+60,heart_rate_rr,Mahalanobis magnitude,A107,0.426801192,1.659484521,1.232683329
+60,heart_rate_rr,Mahalanobis magnitude,A108,1.831321269,2.667819219,0.836497950
+60,heart_rate_rr,Mahalanobis magnitude,A109,0.843676447,0.741855307,-0.101821140
+60,heart_rate_rr,Mahalanobis magnitude,A110,0.760209082,1.290979188,0.530770106
+60,heart_rate_rr,Mahalanobis magnitude,A111,0.852721852,1.810072918,0.957351066
+60,heart_rate_rr,Mahalanobis magnitude,A113,1.259990612,12.797918328,11.537927716
+60,heart_rate_rr,Mahalanobis magnitude,A114,1.224095263,0.950761339,-0.273333924
+60,heart_rate_rr,Mahalanobis magnitude,A115,1.498636316,1.484909667,-0.013726649
+60,heart_rate_rr,Mahalanobis magnitude,A116,1.808338685,2.003949455,0.195610770
+60,heart_rate_rr,Mahalanobis magnitude,A118,0.561053840,0.710951499,0.149897659
+60,heart_rate_rr,Mahalanobis magnitude,A119,1.187168259,1.142125714,-0.045042546
+60,heart_rate_rr,Mahalanobis magnitude,A120,1.303524084,1.454591061,0.151066976
+60,heart_rate_rr,Mahalanobis magnitude,A121,0.804126045,1.407772758,0.603646713
+60,heart_rate_rr,Mean absolute standardized change,A101,0.538321041,1.674056874,1.135735833
+60,heart_rate_rr,Mean absolute standardized change,A102,1.174934140,1.104953030,-0.069981111
+60,heart_rate_rr,Mean absolute standardized change,A103,0.835717140,1.017487954,0.181770814
+60,heart_rate_rr,Mean absolute standardized change,A104,1.181440686,1.112071215,-0.069369470
+60,heart_rate_rr,Mean absolute standardized change,A105,0.646204637,0.559032982,-0.087171654
+60,heart_rate_rr,Mean absolute standardized change,A106,0.598295777,1.012634546,0.414338769
+60,heart_rate_rr,Mean absolute standardized change,A107,0.357457752,1.312927915,0.955470163
+60,heart_rate_rr,Mean absolute standardized change,A108,1.645387747,2.227694318,0.582306571
+60,heart_rate_rr,Mean absolute standardized change,A109,0.874853167,0.647839572,-0.227013595
+60,heart_rate_rr,Mean absolute standardized change,A110,0.576850577,1.195147789,0.618297213
+60,heart_rate_rr,Mean absolute standardized change,A111,0.738545694,1.082987314,0.344441620
+60,heart_rate_rr,Mean absolute standardized change,A113,1.003025171,4.991883693,3.988858522
+60,heart_rate_rr,Mean absolute standardized change,A114,1.296624794,0.850343634,-0.446281160
+60,heart_rate_rr,Mean absolute standardized change,A115,1.038342493,1.237438472,0.199095979
+60,heart_rate_rr,Mean absolute standardized change,A116,1.548175102,1.572268776,0.024093674
+60,heart_rate_rr,Mean absolute standardized change,A118,0.464946645,0.619756389,0.154809744
+60,heart_rate_rr,Mean absolute standardized change,A119,1.192944062,0.876261274,-0.316682788
+60,heart_rate_rr,Mean absolute standardized change,A120,0.984186473,0.922026064,-0.062160409
+60,heart_rate_rr,Mean absolute standardized change,A121,0.752068724,0.999134063,0.247065338
+60,hrv,Mahalanobis magnitude,A101,1.604785425,1.818182679,0.213397253
+60,hrv,Mahalanobis magnitude,A102,4.348698794,3.159507724,-1.189191070
+60,hrv,Mahalanobis magnitude,A103,1.762326208,2.663956900,0.901630692
+60,hrv,Mahalanobis magnitude,A104,1.715919750,2.050031916,0.334112167
+60,hrv,Mahalanobis magnitude,A105,2.027914167,2.968999324,0.941085157
+60,hrv,Mahalanobis magnitude,A106,2.334239716,4.306147267,1.971907551
+60,hrv,Mahalanobis magnitude,A107,2.464275394,3.322646546,0.858371152
+60,hrv,Mahalanobis magnitude,A108,2.359428843,3.097177865,0.737749022
+60,hrv,Mahalanobis magnitude,A109,1.504025755,1.965065763,0.461040008
+60,hrv,Mahalanobis magnitude,A110,2.632310440,2.990674109,0.358363669
+60,hrv,Mahalanobis magnitude,A111,2.299068986,2.202770204,-0.096298781
+60,hrv,Mahalanobis magnitude,A113,1.369303206,5.528695547,4.159392341
+60,hrv,Mahalanobis magnitude,A114,1.983829246,2.646171216,0.662341971
+60,hrv,Mahalanobis magnitude,A115,1.369974641,2.429758111,1.059783470
+60,hrv,Mahalanobis magnitude,A116,1.548568617,2.185115264,0.636546647
+60,hrv,Mahalanobis magnitude,A118,0.930242648,1.066676283,0.136433635
+60,hrv,Mahalanobis magnitude,A119,1.551555865,2.445125348,0.893569483
+60,hrv,Mahalanobis magnitude,A120,1.806305716,1.897972430,0.091666714
+60,hrv,Mahalanobis magnitude,A121,2.176040960,4.325401766,2.149360806
+60,hrv,Mean absolute standardized change,A101,0.836326799,0.639122510,-0.197204289
+60,hrv,Mean absolute standardized change,A102,1.674425817,0.983754298,-0.690671519
+60,hrv,Mean absolute standardized change,A103,0.673575337,1.052704741,0.379129404
+60,hrv,Mean absolute standardized change,A104,0.837608230,1.150238838,0.312630608
+60,hrv,Mean absolute standardized change,A105,0.886333748,1.243977091,0.357643343
+60,hrv,Mean absolute standardized change,A106,0.892567245,1.470000607,0.577433362
+60,hrv,Mean absolute standardized change,A107,1.114449910,1.465767257,0.351317347
+60,hrv,Mean absolute standardized change,A108,1.288037415,1.592590512,0.304553097
+60,hrv,Mean absolute standardized change,A109,0.942225376,0.931273470,-0.010951905
+60,hrv,Mean absolute standardized change,A110,1.183045946,1.570934637,0.387888692
+60,hrv,Mean absolute standardized change,A111,1.021002104,1.082050684,0.061048579
+60,hrv,Mean absolute standardized change,A113,0.685502468,2.614095374,1.928592907
+60,hrv,Mean absolute standardized change,A114,0.848038510,0.906812397,0.058773887
+60,hrv,Mean absolute standardized change,A115,0.696139429,1.223134528,0.526995099
+60,hrv,Mean absolute standardized change,A116,0.706290104,0.924444959,0.218154856
+60,hrv,Mean absolute standardized change,A118,0.448931648,0.501613540,0.052681892
+60,hrv,Mean absolute standardized change,A119,0.830663719,0.695621756,-0.135041963
+60,hrv,Mean absolute standardized change,A120,1.100926704,0.940331682,-0.160595022
+60,hrv,Mean absolute standardized change,A121,1.324837309,1.894111389,0.569274080
+60,independent_pca,Mahalanobis magnitude,A101,0.778473125,1.406770868,0.628297743
+60,independent_pca,Mahalanobis magnitude,A102,1.875838558,1.156566708,-0.719271851
+60,independent_pca,Mahalanobis magnitude,A103,1.055843696,1.310801729,0.254958032
+60,independent_pca,Mahalanobis magnitude,A104,1.148102056,1.208579519,0.060477462
+60,independent_pca,Mahalanobis magnitude,A105,1.117842936,1.343791483,0.225948546
+60,independent_pca,Mahalanobis magnitude,A106,1.044961687,1.801727097,0.756765410
+60,independent_pca,Mahalanobis magnitude,A107,1.188363016,1.740184623,0.551821607
+60,independent_pca,Mahalanobis magnitude,A108,1.557234319,2.298070391,0.740836072
+60,independent_pca,Mahalanobis magnitude,A109,0.978412001,1.043629010,0.065217009
+60,independent_pca,Mahalanobis magnitude,A110,1.273082191,1.555856066,0.282773875
+60,independent_pca,Mahalanobis magnitude,A111,0.988020471,1.581637617,0.593617146
+60,independent_pca,Mahalanobis magnitude,A113,0.887172907,4.326729919,3.439557012
+60,independent_pca,Mahalanobis magnitude,A114,1.258723339,1.086629472,-0.172093867
+60,independent_pca,Mahalanobis magnitude,A115,0.845630903,2.118157228,1.272526326
+60,independent_pca,Mahalanobis magnitude,A116,1.387875637,1.426105540,0.038229903
+60,independent_pca,Mahalanobis magnitude,A118,0.480230018,0.632966791,0.152736773
+60,independent_pca,Mahalanobis magnitude,A119,1.075739758,0.939397973,-0.136341785
+60,independent_pca,Mahalanobis magnitude,A120,1.095141557,0.983964057,-0.111177500
+60,independent_pca,Mahalanobis magnitude,A121,1.425533348,5.822034503,4.396501155
+60,independent_pca,Mean absolute standardized change,A101,0.596629497,0.940179430,0.343549933
+60,independent_pca,Mean absolute standardized change,A102,1.430783394,0.765857234,-0.664926160
+60,independent_pca,Mean absolute standardized change,A103,0.725946580,0.934655963,0.208709383
+60,independent_pca,Mean absolute standardized change,A104,0.791428599,0.926072520,0.134643921
+60,independent_pca,Mean absolute standardized change,A105,0.840429898,0.992640575,0.152210677
+60,independent_pca,Mean absolute standardized change,A106,0.783953253,1.418454072,0.634500819
+60,independent_pca,Mean absolute standardized change,A107,0.872100931,1.188225174,0.316124243
+60,independent_pca,Mean absolute standardized change,A108,1.176166351,1.745261074,0.569094723
+60,independent_pca,Mean absolute standardized change,A109,0.700372178,0.760067873,0.059695695
+60,independent_pca,Mean absolute standardized change,A110,0.877805504,1.180146005,0.302340501
+60,independent_pca,Mean absolute standardized change,A111,0.700123884,1.119071000,0.418947117
+60,independent_pca,Mean absolute standardized change,A113,0.589819477,2.804015509,2.214196032
+60,independent_pca,Mean absolute standardized change,A114,0.876000226,0.809867773,-0.066132452
+60,independent_pca,Mean absolute standardized change,A115,0.619655471,1.646744511,1.027089040
+60,independent_pca,Mean absolute standardized change,A116,0.934077592,1.040293373,0.106215781
+60,independent_pca,Mean absolute standardized change,A118,0.331817710,0.482498640,0.150680929
+60,independent_pca,Mean absolute standardized change,A119,0.782139466,0.678237886,-0.103901580
+60,independent_pca,Mean absolute standardized change,A120,0.751293827,0.669553317,-0.081740510
+60,independent_pca,Mean absolute standardized change,A121,0.909075648,3.014340338,2.105264690
+60,reduced,Mahalanobis magnitude,A101,0.098828139,0.179344936,0.080516796
+60,reduced,Mahalanobis magnitude,A102,0.232887950,0.189232033,-0.043655917
+60,reduced,Mahalanobis magnitude,A103,0.164619469,0.134747660,-0.029871809
+60,reduced,Mahalanobis magnitude,A104,0.149339583,0.189184947,0.039845364
+60,reduced,Mahalanobis magnitude,A105,0.382743550,0.340319519,-0.042424030
+60,reduced,Mahalanobis magnitude,A106,0.109500655,0.208354533,0.098853878
+60,reduced,Mahalanobis magnitude,A107,0.149765021,0.253992381,0.104227360
+60,reduced,Mahalanobis magnitude,A108,0.228137311,0.352533451,0.124396140
+60,reduced,Mahalanobis magnitude,A109,0.139924280,0.152870309,0.012946029
+60,reduced,Mahalanobis magnitude,A110,0.200510277,0.229529303,0.029019026
+60,reduced,Mahalanobis magnitude,A111,0.127812662,0.593429188,0.465616526
+60,reduced,Mahalanobis magnitude,A113,0.124282989,2.853680692,2.729397704
+60,reduced,Mahalanobis magnitude,A114,0.188657574,0.185444801,-0.003212773
+60,reduced,Mahalanobis magnitude,A115,0.130811413,1.211642460,1.080831047
+60,reduced,Mahalanobis magnitude,A116,0.180407537,0.185753016,0.005345480
+60,reduced,Mahalanobis magnitude,A118,0.079104865,0.098698873,0.019594008
+60,reduced,Mahalanobis magnitude,A119,0.156070256,0.176073814,0.020003558
+60,reduced,Mahalanobis magnitude,A120,0.191013318,0.267176797,0.076163479
+60,reduced,Mahalanobis magnitude,A121,0.339696569,1.209898637,0.870202068
+60,reduced,Mean absolute standardized change,A101,0.555754986,0.906696526,0.350941540
+60,reduced,Mean absolute standardized change,A102,1.219083049,1.141276309,-0.077806740
+60,reduced,Mean absolute standardized change,A103,0.881072300,0.783375678,-0.097696623
+60,reduced,Mean absolute standardized change,A104,0.880431727,1.061118992,0.180687265
+60,reduced,Mean absolute standardized change,A105,1.548873675,1.758745480,0.209871805
+60,reduced,Mean absolute standardized change,A106,0.625470147,1.084562786,0.459092639
+60,reduced,Mean absolute standardized change,A107,0.714885559,1.263855682,0.548970122
+60,reduced,Mean absolute standardized change,A108,1.262426605,1.826199816,0.563773211
+60,reduced,Mean absolute standardized change,A109,0.902232607,0.865030346,-0.037202261
+60,reduced,Mean absolute standardized change,A110,1.156367872,1.360718843,0.204350971
+60,reduced,Mean absolute standardized change,A111,0.750858828,2.036244180,1.285385352
+60,reduced,Mean absolute standardized change,A113,0.654325751,12.982271769,12.327946018
+60,reduced,Mean absolute standardized change,A114,1.036318176,1.008210694,-0.028107482
+60,reduced,Mean absolute standardized change,A115,0.687308473,5.291281862,4.603973389
+60,reduced,Mean absolute standardized change,A116,0.935046356,0.963424155,0.028377799
+60,reduced,Mean absolute standardized change,A118,0.462862968,0.600774495,0.137911527
+60,reduced,Mean absolute standardized change,A119,0.916442989,0.983018764,0.066575775
+60,reduced,Mean absolute standardized change,A120,1.107914432,1.252887088,0.144972656
+60,reduced,Mean absolute standardized change,A121,1.675740830,4.596558728,2.920817898
