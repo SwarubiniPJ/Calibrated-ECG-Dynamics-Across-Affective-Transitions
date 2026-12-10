@@ -1,1 +1,7 @@
-
+Window_sec,Condition,Unique_windowIDs,Median_RR_raw,Q1,Q3,Median_RR_not_corrected,Median_correction_pct
+30,A,1254,35,32,38,34,0
+30,NA,1159,35,33,39,35,0
+45,A,1045,53,49,57,52,1.6949153
+45,NA,950,53,49,58,53,1.6393443
+60,A,855,71,66,76,70,1.3513514
+60,NA,760,71,66,78,70,1.3513514
