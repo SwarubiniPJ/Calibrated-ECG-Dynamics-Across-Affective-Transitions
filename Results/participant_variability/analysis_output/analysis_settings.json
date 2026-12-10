@@ -1,1 +1,18 @@
-
+{
+  "input": "upload/Nature_Timing_Validated_Results_V4(3).zip",
+  "windows_seconds": [
+    30,
+    45,
+    60
+  ],
+  "rr_threshold_percent": 20,
+  "representation": "reduced",
+  "method": "CovIC",
+  "search_window": "post_only",
+  "bootstrap_replicates": 10000,
+  "permutation_replicates": 10000,
+  "random_seed": 20261203,
+  "interval": "participant percentile bootstrap, unadjusted",
+  "p_values": "Monte Carlo participant sign-flip, two-sided, unadjusted",
+  "note": "Exploratory post-hoc checks reuse saved V4 magnitude and covariance; not end-to-end refits. Fixed clip order prohibits causal separation."
+}
