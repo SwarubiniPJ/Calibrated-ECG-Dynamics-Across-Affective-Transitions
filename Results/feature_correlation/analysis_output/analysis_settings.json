@@ -1,1 +1,43 @@
-
+{
+  "master_sha256": "8a5353d4f547736fc2ea2a9342ab3d83d855f13e48ce98061e14a3da88b031ad",
+  "manifest_sha256": "8a5353d4f547736fc2ea2a9342ab3d83d855f13e48ce98061e14a3da88b031ad",
+  "sha256_matches": true,
+  "seed": 20261205,
+  "bootstrap": 10000,
+  "permutations": 10000,
+  "primary_features": [
+    "ECG_Mean",
+    "ECG_STD",
+    "ECG_Skew",
+    "ECG_Kurtosis",
+    "MeanHR",
+    "StdHR",
+    "MinHR",
+    "MaxHR",
+    "RMSSD",
+    "MADNN",
+    "pNN20",
+    "pNN50"
+  ],
+  "subset_absrho_0_80_within_original_features": [
+    "ECG_Mean",
+    "ECG_STD",
+    "ECG_Skew",
+    "ECG_Kurtosis",
+    "MeanHR",
+    "StdHR",
+    "MinHR",
+    "MaxHR",
+    "RMSSD",
+    "MADNN",
+    "pNN20",
+    "pNN50"
+  ],
+  "correlation": "original saved 30-second primary-selection Spearman matrix, not a 45/60-s correlation estimate",
+  "sensitivity": "exploratory post-hoc; original fixed normalization; reduced subsets use submatrices of full reduced Ledoit-Wolf covariance, not independently fitted shrinkage covariance; no cross-fit or detector refitting",
+  "intervals_pvalues": "unadjusted participant percentile bootstrap and two-sided Monte Carlo sign flip; sign symmetry/exchangeability assumption",
+  "rr_counts": "cleaned counts include interpolated RR intervals; overlapping windows repeated; do not sum as unique beats",
+  "missingness": "computed on input preprocessed session CSV, not original raw ECG",
+  "r_peak_corrections": "internal NeuroKit2 peak correction counts unavailable in master feature table",
+  "respiration": "no respiration observations or quality plots included; no quantitative quality assertion"
+}
