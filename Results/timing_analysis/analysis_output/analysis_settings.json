@@ -1,0 +1,12 @@
+{
+  "seed": 20261206,
+  "bootstrap_replicates": 10000,
+  "primary_configuration": "reduced features, RR<=20%, CovIC, post-only, fixed saved V4 boundary magnitude",
+  "pvalues": "exact two-sided 2^19 participant sign flips; requires sign symmetry/exchangeability under null",
+  "ci": "unadjusted percentile bootstrap of 19 participant differences; no pipeline refit",
+  "multiplicity": "Holm 3 across window lengths per outcome for reduced primary, Holm 18 across six representations x three windows per outcome",
+  "timing": "saved pooled pseudo control draw distribution; proportions are Monte Carlo draws, not independent participant sample sizes",
+  "overlap": "feasibility audit for all windows; recalibrated 30-s/10-s-step analysis uses AR(1) approximation rho10=rho5^2 and saved covariance, recalibrated on thinned controls; retains overlap; no full pipeline refit or independence proof",
+  "simulation": "reduced, 50% affected dimensions, post-only, covariance-aware IC; means pooled across early/middle/late simulated change positions; simulation-model specific",
+  "no_multiple_comparison_claim": "unadjusted CIs are not equivalent to Holm-adjusted P values"
+}
