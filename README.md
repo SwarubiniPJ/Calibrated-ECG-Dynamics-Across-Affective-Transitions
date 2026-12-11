@@ -1,6 +1,5 @@
 # Control-calibrated ECG analysis across affective-video transitions
 
-
 This repository contains ECG feature-extraction, cardiovascular transition analysis, validation and figure-generation code for a secondary analysis of the Anxiety Dataset 2022. The analysis compares ECG-derived cardiovascular change at fixed video boundaries with change at matched within-video control time points.
 
 The anxiety-labelled (A) and non-anxiety-labelled (NA) categories refer to the intended video categories, not continuously measured psychological states. All participants viewed the same video sequence, so transition direction cannot be separated from video content, sequence position or cumulative exposure.
