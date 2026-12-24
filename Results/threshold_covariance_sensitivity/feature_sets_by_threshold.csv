@@ -1,0 +1,4 @@
+Threshold,N_features,Features
+0.8,12,ECG_Mean;ECG_STD;ECG_Skew;ECG_Kurtosis;MeanHR;StdHR;MinHR;MaxHR;RMSSD;MADNN;pNN20;pNN50
+0.9,12,ECG_Mean;ECG_STD;ECG_Skew;ECG_Kurtosis;MeanHR;StdHR;MinHR;MaxHR;RMSSD;MADNN;pNN20;pNN50
+0.95,13,ECG_Mean;ECG_STD;ECG_Skew;ECG_Kurtosis;MeanHR;StdHR;MinHR;MaxHR;SDNN;RMSSD;MADNN;pNN20;pNN50

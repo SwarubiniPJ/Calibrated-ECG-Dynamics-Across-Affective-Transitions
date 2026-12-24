@@ -1,0 +1,7 @@
+check,value,n
+"resp rate recomputed here vs respiration_analysis.py (passing windows): max abs diff, bpm",0.0,4322
+Spearman rho  RSA amplitude vs RSA peak-valley,0.8246023769560835,5847
+Spearman rho  coupling R2 vs lagged cross-correlation,0.7810198859856514,5847
+median fraction of RMSSD attributable to respiratory harmonic,0.42537552684065427,5847
+median RSA amplitude (ms),21.252133153147522,5847
+median mean-HR (bpm),72.26658339652944,5847

@@ -1,0 +1,55 @@
+{
+  "resp_results_folder": "less_restrictive",
+  "resp_band_hz": [
+    0.04,
+    0.4
+  ],
+  "ecg_band_hz": [
+    0.5,
+    20.0
+  ],
+  "peak_prominence": 0.15,
+  "min_windows_per_side": 5,
+  "min_rr_in_resp_span": 16,
+  "max_rr_corrected_pct": 20.0,
+  "bootstrap": 5000,
+  "seed": 42,
+  "models": {
+    "M0_unadjusted": [],
+    "M1_rate": [
+      "d_rate"
+    ],
+    "M2_breathing_pattern(rate+depth+regularity)": [
+      "d_rate",
+      "d_log_belt_amp",
+      "d_cv"
+    ],
+    "M3_RSA_amplitude": [
+      "d_log_rsa_amp"
+    ],
+    "M4_RSA_peak_valley": [
+      "d_log_rsa_pv"
+    ],
+    "M5_RSA_gain": [
+      "d_log_rsa_gain"
+    ],
+    "M6_coupling_R2": [
+      "d_crc_r2"
+    ],
+    "M7_coupling_xcorr": [
+      "d_crc_xcorr"
+    ],
+    "M8_RSA+rate+depth  [PRIMARY]": [
+      "d_rate",
+      "d_log_belt_amp",
+      "d_log_rsa_amp"
+    ],
+    "M9_full(rate+depth+regularity+RSA+coupling)": [
+      "d_rate",
+      "d_log_belt_amp",
+      "d_cv",
+      "d_log_rsa_amp",
+      "d_crc_r2"
+    ]
+  }
+}
